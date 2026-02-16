@@ -1,0 +1,8 @@
+<resources>
+    <color name="purple_500">#6200EE</color>      <!-- Primary button color -->
+    <color name="purple_700">#3700B3</color>
+    <color name="green_500">#388E3C</color>      <!-- Done button -->
+    <color name="red_500">#D32F2F</color>        <!-- Delete button -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
